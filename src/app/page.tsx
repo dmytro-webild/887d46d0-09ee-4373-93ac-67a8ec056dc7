@@ -47,9 +47,9 @@ export default function LandingPage() {
         {
           name: "Delivery",          id: "#delivery"},
       ]}
-      brandName="Raybells"
+      brandName="Raybells Restaurant"
       button={{
-        text: "Order Now",        href: "#delivery"}}
+        text: "Order Now",          href: "#delivery"}}
     />
   </div>
 
@@ -223,7 +223,7 @@ export default function LandingPage() {
 
   <div id="footer" data-section="footer">
       <FooterCard
-      logoText="Raybells"
+      logoText="Raybells Restaurant"
       copyrightText="© 2024 Raybells | All rights reserved."
       socialLinks={[
         {
